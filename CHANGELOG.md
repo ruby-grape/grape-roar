@@ -13,6 +13,7 @@
 * [#47](https://github.com/ruby-grape/grape-roar/pull/47): Document Swagger response metadata using the optional grape-swagger-representable parser and Roar decorators; run MongoDB 8.0 CI jobs on Ubuntu 22.04 to avoid unsupported Linux kernels - [@dblock](https://github.com/dblock).
 * [#49](https://github.com/ruby-grape/grape-roar/pull/49): Document application-local CRUD endpoints with input/output representers, validated writable fields, partial updates, and explicit persistence failures; use product-oriented class names in CRUD and parameter examples - [@dblock](https://github.com/dblock).
 * Your contribution here.
+* [#52](https://github.com/ruby-grape/grape-roar/pull/52): Remove Tidelift funding - [@dblock](https://github.com/dblock).
 
 ### 0.5.0 (2025/09/25)
 
